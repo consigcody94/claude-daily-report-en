@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.ruff_cache/
+*.egg-info/
+venv/
+.venv/
+.ddr-venv/
+.env
+
+# local run artifacts (collected session data, generated reports)
+_run/
